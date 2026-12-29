@@ -1,5 +1,5 @@
 markdown
-# Data-Analytics-Portfolio
+# Retail-sales-profitability-analysis
 **Aryan Pratap Singh** | M.Sc. Mathematics (BHU)
 Transitioning into Data & Quantitative Analytics (SQL, Python, Excel, Power BI)
 ## Projects & Case Studies
