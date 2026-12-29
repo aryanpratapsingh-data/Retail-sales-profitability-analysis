@@ -40,10 +40,14 @@ A national retail chain generated **$2.30M in total revenue** across 9,994 order
 ## 4. Dashboard & Visuals
 
 ### Executive Profitability Dashboard
-<img width="3000" height="1800" alt="sub_category_profit" src="https://github.com/user-attachments/assets/7bc5972c-851d-47b1-b54d-015798112561" />
+<img width="1492" height="1407" alt="IMG_0326" src="https://github.com/user-attachments/assets/3d07fddb-c5bc-40bc-b91e-6c94ad22287b" />
+
 
 
 ### Profit by Sub-Category & Discount Impact
+<img width="3000" height="1800" alt="sub_category_profit" src="https://github.com/user-attachments/assets/03f36d4d-8fc7-41c3-8752-50d89f673755" />
+
+
 <img width="2400" height="1500" alt="discount_threshold" src="https://github.com/user-attachments/assets/c54293fc-6f3c-4744-96ed-73c67f9164be" />
 
 
