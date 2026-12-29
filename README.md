@@ -1,8 +1,5 @@
 # 📊 Retail Sales & Profitability Analysis (Superstore Dataset)
 
-![Tools](https://shields.io)
-![Status](https://shields.io)
-
 ## 1. Business Problem
 A national retail chain generated **$2.30M in total revenue** across 9,994 orders, yet overall net profitability remained suppressed at **12.47% ($286.4K)**, with nearly **1 in 5 orders (18.7%) losing money**. 
 
@@ -43,13 +40,10 @@ A national retail chain generated **$2.30M in total revenue** across 9,994 order
 ## 4. Dashboard & Visuals
 
 ### Executive Profitability Dashboard
-![Executive Dashboard](images/dashboard_overview.png)
+PASTE_DASHBOARD_IMAGE_HERE
 
 ### Profit by Sub-Category & Discount Impact
-
-| Sub-Category Profitability | Discount vs. Profit Margin |
-| :---: | :---: |
-| ![Sub-Category Profit](images/sub_category_profit.png) | ![Discount Impact](images/discount_threshold.png) |
+PASTE_DASHBOARD_IMAGE_HERE
 
 ---
 
